@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Shop</title>
+    <link rel="icon" type="image/x-icon" href="../kpk/favicon.ico">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stilus.css">
+
+    <script src="../js/szuro.js" defer></script>
+
+</head>
+<body class="termek">
+    <header id="header">
+        <div class="fej">
+            <h1><a href="../index.html">Aurora</a></h1>
+            <nav >
+                <ul class="menu">
+                    <li><a href="shop.html">Termékek</a></li>
+                    <li><a href="cart.html"><img src="../ikonok/shopping-basket.svg" alt="Kosár" class="icon"></a></li>
+                </ul>
+            </nav>
+        </div>    
+    </header>
+
+    <div class="szuro-sor">
+        <div class="szuro">
+            <label for="materialFilter">Anyag</label>
+            <select id="materialFilter">
+            <option value="all">Összes</option>
+            <option value="arany">Sárgaarany</option>
+            <option value="rose gold">Rozéarany</option>
+            <option value="ezüst">Ezüst</option>
+            <option value="platina">Platina</option>
+            <option value="kevert">Vegyes</option>
+            </select>
+        </div>
+
+        <div class="szuro">
+            <label for="priceFilter">Max ár (Ft)</label>
+            <input id="priceFilter" type="range" min="50000" max="250000" step="10000" value="250000">
+            <span id="priceValue">250 000 Ft</span>
+        </div>
+
+        <button id="resetFilters" class="reset">Szűrők törlése</button>
+    </div>
+
+    <div class="konténer">
+        <div class="kartya" data-material="arany" data-price="190000"><a href="product.html">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng1.jpg" alt="Tiffany Forever">
+                <img class="masodik" src="../kpk/rng1b.jpeg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Forever</h3>
+            <span class="ár">190 000 Ft</span>
+            <p class="leiras">Sárgaarany gyűrű gyémántokkal, 3 mm</p>
+        </a></div>
+
+        <div class="kartya" data-material="platina" data-price="170000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng2.jpg" alt="Tiffany Forever">
+                <img class="masodik" src="../kpk/rng2b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Forever</h3>
+            <span class="ár">170 000 Ft</span>
+            <p class="leiras">Platina gyűrű gyémántokkal kirakott félkörrel, 3 mm</p>
+        </div>
+
+        <div class="kartya" data-material="rose gold" data-price="150000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng3.jpg" alt="Tiffany T">
+                <img class="masodik" src="../kpk/rng3b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany T</h3>
+            <span class="ár">150 000 FT</span>
+            <p class="leiras">Drótgyűrű rose goldban gyöngyházzal</p>
+        </div>
+
+        <div class="kartya" data-material="rose gold" data-price="150000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng4.jpg" alt="Tiffany Knot">
+                <img class="masodik" src="../kpk/rng4b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Knot</h3>
+            <span class="ár">150 000 Ft</span>
+            <p class="leiras">Rose gold gyűrű gyémántokkal</p>
+        </div>
+
+        <div class="kartya" data-material="arany" data-price="120000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng5.jpg" alt="Paloma's Graffiti">
+                <img class="masodik" src="../kpk/rng5b.jpg" alt="">
+            </div>
+            <h3 class="nev">Paloma's Graffiti</h3>
+            <span class="ár">120 000 Ft</span>
+            <p class="leiras">Sárgaarany szerelmes gyűrű, mini</p>
+        </div>
+
+        <div class="kartya" data-material="kevert" data-price="200000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng6.jpg" alt="Sixteen Stone by Tiffany">
+                <img class="masodik" src="../kpk/rng6b.jpg" alt="">
+            </div>
+            <h3 class="nev">Sixteen Stone by Tiffany</h3>
+            <span class="ár">200 000 Ft</span>
+            <p class="leiras">Keskeny platina és sárgaarany gyűrű gyémántokkal</p>
+        </div>
+
+        <div class="kartya" data-material="ezüst" data-price="90000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng7.jpg" alt="Paloma Picasso">
+                <img class="masodik" src="../kpk/rng7b.jpg" alt="">
+            </div>
+            <h3 class="nev">Paloma Picasso</h3>
+            <span class="ár">90 000 Ft</span>
+            <p class="leiras">Olajfalevél ezüst gyűrű</p>
+        </div>
+
+        <div class="kartya" data-material="arany" data-price="110000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng8.jpg" alt="Tiffany Forever">
+                <img class="masodik" src="../kpk/rng8b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Forever</h3>
+            <span class="ár">110 000 FT</span>
+            <p class="leiras">Sárgaarany karikagyűrű, 3 mm</p>
+        </div>
+
+        <div class="kartya" data-material="platina" data-price="190000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng9.jpg" alt="Tiffany Victoria">
+                <img class="masodik" src="../kpk/rng9b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Victoria</h3>
+            <span class="ár">190 000 Ft</span>
+            <p class="leiras">Váltakozó platina gyűrű</p>
+        </div>
+
+        <div class="kartya" data-material="rose gold" data-price="150000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng10.jpg" alt="Tiffany T">
+                <img class="masodik" src="../kpk/rng10b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany T</h3>
+            <span class="ár">150 000 Ft</span>
+            <p class="leiras">True Narrow gyűrű rozéaranyban</p>
+        </div>
+
+        <div class="kartya" data-material="ezüst" data-price="220000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng11.jpg" alt="Tiffany Metro">
+                <img class="masodik" src="../kpk/rng11b.jpg" alt="">
+            </div>
+            <h3 class="nev">Tiffany Metro</h3>
+            <span class="ár">220 000 Ft</span>
+            <p class="leiras">Ötsoros gyűrű</p>
+        </div>
+
+        <div class="kartya" data-material="arany" data-price="180000">
+            <div class="kepek">
+                <img class="elso" src="../kpk/rng12.jpg" alt="Elsa Peretti">
+                <img class="masodik" src="../kpk/rng12b.jpg" alt="">
+            </div>
+            <h3 class="nev">Elsa Peretti</h3>
+            <span class="ár">180 000 Ft</span>
+            <p class="leiras">Hullámos egysoros gyémánt gyűrű</p>
+        </div>
+
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-col brand">
+            <h3>Aurora</h3>
+            <p>Időtálló elegancia, kézzel készítve 1910 óta.</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Kapcsolat</h4>
+            <p>info@aurora.hu</p>
+            <p>+36 30 123 4567</p>
+            <p>Budapest, HU</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Menü</h4>
+            <a href="index.html">Kezdőlap</a>
+            <a href="products.html">Termékek</a>
+            <a href="cart.html">Kosár</a>
+            <a href="#">Kapcsolat</a>
+            </div>
+
+            <div class="footer-col">
+            <h4>Információ</h4>
+            <a href="#">Szállítás</a>
+            <a href="#">Garancia</a>
+            <a href="#">ÁSZF</a>
+            <a href="#">Adatkezelés</a>
+
+            <div class="social">
+                <a href="#"><img src="../ikonok/instagram.svg" alt="instagram" class="icon"></a>
+                <a href="#"><img src="../ikonok/facebook.svg" alt="facebook" class="icon"></a>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Aurora Jewelry
+        </div>
+    </footer>
+    
+</body>
+</html>

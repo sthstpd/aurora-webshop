@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora kosár</title>
+    <link rel="icon" type="image/x-icon" href="../kpk/favicon.ico">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stilus.css">
+
+    <script src="../js/kosar.js" defer></script>
+    <script src="../js/validalas.js" defer></script>
+
+</head>
+
+<body class="termek">
+    <header id="header">
+        <div class="fej">
+            <h1><a href="../index.html">Aurora</a></h1>
+            <nav >
+                <ul class="menu">
+                    <li><a href="shop.html">Termékek</a></li>
+                    <li><a href="cart.html"><img src="../ikonok/shopping-basket.svg" alt="Kosár" class="icon"></a></li>
+                </ul>
+            </nav>
+        </div>    
+    </header>
+
+    <div class="elem">
+        <h2>Kosár</h2>
+        <div id="cartList"></div>
+        <p id="total"></p>
+    </div>
+    
+
+
+    <form id="checkoutForm" novalidate>
+
+    <div class="field">
+        <label for="fullName">Teljes név *</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Pl. Kiss Anna">
+        <small class="error" id="err-fullName"></small>
+    </div>
+
+    <div class="field">
+        <label for="email">E-mail cím *</label>
+        <input type="email" id="email" name="email" placeholder="anna@email.com">
+        <small class="error" id="err-email"></small>
+    </div>
+
+    <div class="field">
+        <label for="phone">Telefonszám *</label>
+        <input type="tel" id="phone" name="phone" placeholder="+36 30 123 4567">
+        <small class="error" id="err-phone"></small>
+    </div>
+
+    <div class="field">
+        <label for="shipping">Szállítási mód *</label>
+        <select id="shipping" name="shipping">
+        <option value="">Válassz...</option>
+        <option value="gls">GLS házhozszállítás</option>
+        <option value="foxpost">FOXPOST automata</option>
+        <option value="personal">Személyes átvétel</option>
+        </select>
+        <small class="error" id="err-shipping"></small>
+    </div>
+
+    <div class="field">
+        <label for="zip">Irányítószám *</label>
+        <input type="number" id="zip" name="zip" placeholder="1234">
+        <small class="error" id="err-zip"></small>
+    </div>
+
+    <div class="field">
+        <label for="address">Szállítási cím *</label>
+        <textarea id="address" name="address" rows="3"
+        placeholder="Utca, házszám, emelet, ajtó..."></textarea>
+        <small class="error" id="err-address"></small>
+    </div>
+
+    <fieldset class="field">
+        <legend>Fizetés *</legend>
+        <label><input type="radio" name="payment" value="card"> Bankkártya</label>
+        <label><input type="radio" name="payment" value="cash"> Utánvét</label>
+        <label><input type="radio" name="payment" value="transfer"> Átutalás</label>
+        <small class="error" id="err-payment"></small>
+    </fieldset>
+
+    <div class="field checkbox">
+        <label>
+        <input type="checkbox" id="terms" name="terms">
+        Elfogadom az ÁSZF-et és az adatkezelést *
+        </label>
+        <small class="error" id="err-terms"></small>
+    </div>
+
+    <button class="btn primary" type="submit">Megrendelés</button>
+    <p id="formMsg" class="form-msg"></p>
+    </form>
+
+
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-col brand">
+            <h3>Aurora</h3>
+            <p>Időtálló elegancia, kézzel készítve 1910 óta.</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Kapcsolat</h4>
+            <p>info@aurora.hu</p>
+            <p>+36 30 123 4567</p>
+            <p>Budapest, HU</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Menü</h4>
+            <a href="index.html">Kezdőlap</a>
+            <a href="products.html">Termékek</a>
+            <a href="cart.html">Kosár</a>
+            <a href="#">Kapcsolat</a>
+            </div>
+
+            <div class="footer-col">
+            <h4>Információ</h4>
+            <a href="#">Szállítás</a>
+            <a href="#">Garancia</a>
+            <a href="#">ÁSZF</a>
+            <a href="#">Adatkezelés</a>
+
+            <div class="social">
+                <a href="#"><img src="../ikonok/instagram.svg" alt="instagram" class="icon"></a>
+                <a href="#"><img src="../ikonok/facebook.svg" alt="facebook" class="icon"></a>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Aurora Jewelry
+        </div>
+    </footer>
+
+</body>
+</html>
